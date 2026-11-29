@@ -57,7 +57,7 @@
 
 It is built for players who want a comedy RPG they can play hands-free, and on the shared **[VoiceRPG engine](https://github.com/Todd0042/voice-rpg-engine)**. The game has four main parts:
 
-1. **The candidate select**: pick Commander America (Red) or Hill-Rod (Blue); the pick chooses your campaign.
+1. **The candidate select**: pick Commander America (Red) or Hill-Rod (Blue); the pick chooses your campaign, in Pure Story Mode too.
 2. **The story**: five Acts of narrated, branching scenes with six rotating satirical narrators.
 3. **Voice-commanded battles**: 35 story fights where how you speak a spell changes how hard it hits.
 4. **Pocket Mode**: the whole game read aloud and answered by voice, with the screen locked.
