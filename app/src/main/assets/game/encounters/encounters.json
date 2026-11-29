@@ -11,7 +11,7 @@
       "enemies": [
         {
           "templateId": "pundit_producer",
-          "atbGauge": 0.35,
+          "atbGauge": 0.0,
           "hp": 133,
           "attack": 280
         },
@@ -19,7 +19,7 @@
           "templateId": "lobbyist",
           "id": "lobbyist_1",
           "isTargeted": true,
-          "atbGauge": 0.25,
+          "atbGauge": 0.0,
           "hp": 157,
           "attack": 315
         }

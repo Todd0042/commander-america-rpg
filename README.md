@@ -326,6 +326,8 @@ Players learn weaknesses by hitting: when a school lands as a weakness, [CombatV
 
 The simulator and targets live in [app/src/test/java/com/voicerpg/engine/balance/](app/src/test/java/com/voicerpg/engine/balance/) (`BattleSimulator.kt`, `BalanceTargets.kt`, `BalanceContractTest.kt`, `BalanceTunerTest.kt`).
 
+Commander America starts a new campaign with 5000 HP (`startingHp` in [commander.json](app/src/main/assets/game/classes/commander.json)), the value Red's fights were tuned with (`combat.maxHp` in [hero.json](app/src/main/assets/game/characters/hero.json)); keep the two equal. In the opening press fight the enemies' gauges start empty, so he acts first.
+
 ---
 
 ## 6. Voice Input & Resonance Scoring
