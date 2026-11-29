@@ -2,7 +2,7 @@
 """Generate all assets from new-asset-generation.md using local FLUX.2 Klein 4B + 2x pixelation.
 
 Walks sequentially through new-asset-generation.md (#01 through #53), generates each
-asset via /home/todd/graphical-studio's ComfyUI + FLUX.2 Klein 4B pipeline, applies
+asset via /home/todd/GitHub/graphical-studio's ComfyUI + FLUX.2 Klein 4B pipeline, applies
 2x pixelation (2x BOX downscale -> palette quantization -> 2x NEAREST upscale), and
 atomically moves/copies each rendered file into its exact in-repo asset destination.
 
@@ -48,7 +48,7 @@ PROMPT_DOC = PROJECT_ROOT / "new-asset-generation.md"
 ASSETS_DIR = PROJECT_ROOT / "app" / "src" / "main" / "assets"
 RES_DIR = PROJECT_ROOT / "app" / "src" / "main" / "res"
 
-STUDIO_ROOT = Path(os.environ.get("GRAPHICAL_STUDIO_DIR", "/home/todd/graphical-studio"))
+STUDIO_ROOT = Path(os.environ.get("GRAPHICAL_STUDIO_DIR", "/home/todd/GitHub/graphical-studio"))
 STUDIO_VENV_PY = STUDIO_ROOT / ".venv" / "bin" / "python"
 COMFY_DIR = STUDIO_ROOT / "ComfyUI"
 
