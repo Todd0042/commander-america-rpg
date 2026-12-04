@@ -14,7 +14,7 @@
           "atbGauge": 0.25,
           "speed": 40,
           "hp": 133,
-          "attack": 280
+          "attack": 27
         },
         {
           "templateId": "lobbyist",
@@ -23,7 +23,7 @@
           "atbGauge": 0.25,
           "speed": 36,
           "hp": 157,
-          "attack": 315
+          "attack": 30
         }
       ],
       "environmentId": "golden_atrium"
@@ -42,19 +42,19 @@
           "isTargeted": true,
           "atbGauge": 0.3,
           "hp": 363,
-          "attack": 290
+          "attack": 28
         },
         {
           "templateId": "pac_strategist",
           "atbGauge": 0.35,
           "hp": 243,
-          "attack": 233
+          "attack": 22
         },
         {
           "templateId": "consultant_checker",
           "atbGauge": 0.2,
           "hp": 225,
-          "attack": 262
+          "attack": 25
         }
       ],
       "environmentId": "debate_stage"
@@ -73,13 +73,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 328,
-          "attack": 339
+          "attack": 33
         },
         {
           "templateId": "dijon_waiter",
           "atbGauge": 0.25,
           "hp": 171,
-          "attack": 247
+          "attack": 24
         }
       ],
       "environmentId": "debate_stage"
@@ -98,19 +98,19 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 426,
-          "attack": 358
+          "attack": 34
         },
         {
           "templateId": "bleachbit_server",
           "atbGauge": 0.2,
           "hp": 219,
-          "attack": 257
+          "attack": 25
         },
         {
           "templateId": "fern_intern",
           "atbGauge": 0.25,
           "hp": 179,
-          "attack": 243
+          "attack": 23
         }
       ],
       "environmentId": "debate_stage"
@@ -186,13 +186,13 @@
           "isTargeted": true,
           "atbGauge": 0.4,
           "hp": 474,
-          "attack": 207
+          "attack": 20
         },
         {
           "templateId": "hostile_fact_checker",
           "atbGauge": 0.3,
           "hp": 356,
-          "attack": 187
+          "attack": 18
         }
       ],
       "environmentId": "national_mall"
@@ -213,19 +213,19 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 654,
-          "attack": 231
+          "attack": 50
         },
         {
           "templateId": "fact_checker",
           "atbGauge": 0.25,
           "hp": 352,
-          "attack": 177
+          "attack": 38
         },
         {
           "templateId": "anonymous_source",
           "atbGauge": 0.2,
           "hp": 315,
-          "attack": 169
+          "attack": 37
         }
       ],
       "environmentId": "house_chamber"
@@ -245,13 +245,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 932,
-          "attack": 265
+          "attack": 42
         },
         {
           "templateId": "plumbing_inspector",
           "atbGauge": 0.25,
           "hp": 613,
-          "attack": 229
+          "attack": 37
         }
       ],
       "environmentId": "supply_gym"
@@ -356,13 +356,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 1500,
-          "attack": 253
+          "attack": 55
         },
         {
           "templateId": "rehoboth_toe_cage_bike",
           "atbGauge": 0.25,
           "hp": 1030,
-          "attack": 209
+          "attack": 45
         }
       ],
       "environmentId": "airport_tarmac"
@@ -384,13 +384,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 1551,
-          "attack": 238
+          "attack": 64
         },
         {
           "templateId": "corvette_garage_drone",
           "atbGauge": 0.25,
           "hp": 1034,
-          "attack": 200
+          "attack": 53
         }
       ],
       "environmentId": "gilded_storage"
@@ -412,19 +412,19 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 958,
-          "attack": 195
+          "attack": 52
         },
         {
           "templateId": "repeat_line_prompter",
           "atbGauge": 0.25,
           "hp": 516,
-          "attack": 154
+          "attack": 41
         },
         {
           "templateId": "two_scoop_golem",
           "atbGauge": 0.2,
           "hp": 561,
-          "attack": 146
+          "attack": 39
         }
       ],
       "environmentId": "ice_cream_parlor"
@@ -532,13 +532,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 1807,
-          "attack": 323
+          "attack": 70
         },
         {
           "templateId": "redaction_guard",
           "atbGauge": 0.25,
           "hp": 1257,
-          "attack": 274
+          "attack": 59
         }
       ],
       "environmentId": "secure_vault"
@@ -561,13 +561,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 1465,
-          "attack": 459
+          "attack": 144
         },
         {
           "templateId": "swiss_cheese_purist",
           "atbGauge": 0.25,
           "hp": 1017,
-          "attack": 387
+          "attack": 122
         }
       ],
       "environmentId": "donut_shop"
@@ -708,13 +708,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 1757,
-          "attack": 366
+          "attack": 115
         },
         {
           "templateId": "sec_420_auditor",
           "atbGauge": 0.25,
           "hp": 1216,
-          "attack": 310
+          "attack": 97
         }
       ],
       "environmentId": "rally_stage"
@@ -737,13 +737,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 1649,
-          "attack": 345
+          "attack": 108
         },
         {
           "templateId": "dealbook_boycott_exec",
           "atbGauge": 0.25,
           "hp": 1049,
-          "attack": 292
+          "attack": 92
         }
       ],
       "environmentId": "convention_floor"
@@ -766,13 +766,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 1751,
-          "attack": 290
+          "attack": 91
         },
         {
           "templateId": "turkish_lie_flat_seat",
           "atbGauge": 0.25,
           "hp": 1117,
-          "attack": 237
+          "attack": 74
         }
       ],
       "environmentId": "airport_lounge"
@@ -795,19 +795,19 @@
           "isTargeted": true,
           "atbGauge": 0.4,
           "hp": 1644,
-          "attack": 202
+          "attack": 63
         },
         {
           "templateId": "kamala_venn_ally",
           "atbGauge": 0.3,
           "hp": 1162,
-          "attack": 168
+          "attack": 53
         },
         {
           "templateId": "joe_naptime_ally",
           "atbGauge": 0.25,
           "hp": 1162,
-          "attack": 168
+          "attack": 53
         }
       ],
       "environmentId": "finale_arena"
@@ -992,13 +992,13 @@
           "isTargeted": true,
           "atbGauge": 0.25,
           "hp": 1998,
-          "attack": 456
+          "attack": 143
         },
         {
           "templateId": "mandate_drone",
           "atbGauge": 0.35,
           "hp": 1077,
-          "attack": 395
+          "attack": 124
         }
       ],
       "environmentId": "bus_depot"
@@ -1021,19 +1021,19 @@
           "isTargeted": true,
           "atbGauge": 0.4,
           "hp": 1239,
-          "attack": 515
+          "attack": 162
         },
         {
           "templateId": "yellow_venn",
           "atbGauge": 0.45,
           "hp": 561,
-          "attack": 393
+          "attack": 123
         },
         {
           "templateId": "blue_venn",
           "atbGauge": 0.3,
           "hp": 594,
-          "attack": 363
+          "attack": 114
         }
       ],
       "environmentId": "coconut_grove"

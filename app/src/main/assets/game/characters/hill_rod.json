@@ -11,7 +11,7 @@
     "audio/quotes/hillary/hillary_congratulated_trump.ogg"
   ],
   "combat": {
-    "maxHp": 340,
+    "maxHp": 380,
     "speed": 72,
     "defense": 0,
     "avatarTint": "#64B5F6",

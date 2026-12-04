@@ -15,10 +15,10 @@
   "outOfTurnLine": "That's in {owner}'s file! I'm Kash Patel, let's declassify the truth or plug the leaks!",
   "combat": {
     "maxHp": 390,
-    "speed": 68,
+    "speed": 70,
     "defense": 25,
     "avatarTint": "#AB47BC",
-    "startAtb": 0.0,
+    "startAtb": 0.5,
     "spellIds": [
       "ca_kash_declassify",
       "ca_kash_clearance"

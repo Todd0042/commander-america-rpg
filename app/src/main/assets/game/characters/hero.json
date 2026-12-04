@@ -20,11 +20,11 @@
   ],
   "outOfTurnLine": "Hold on folks, that's {owner}'s move! Commander America has the tremendous spells ready right here!",
   "combat": {
-    "maxHp": 5000,
+    "maxHp": 480,
     "speed": 70,
     "defense": 35,
     "avatarTint": "#FFD700",
-    "startAtb": 0.0,
+    "startAtb": 0.5,
     "spellIds": [
       "ca_tremendous_strike",
       "ca_rally_patriots"

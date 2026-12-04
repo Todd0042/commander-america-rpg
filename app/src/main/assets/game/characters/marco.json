@@ -15,10 +15,10 @@
   "outOfTurnLine": "That's {owner}'s jurisdiction! I'm Marco Rubio, and I have sanctions and tariffs standing by!",
   "combat": {
     "maxHp": 380,
-    "speed": 65,
+    "speed": 68,
     "defense": 28,
     "avatarTint": "#42A5F5",
-    "startAtb": 0.0,
+    "startAtb": 0.5,
     "spellIds": [
       "ca_marco_filibuster"
     ]
