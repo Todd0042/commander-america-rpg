@@ -225,6 +225,7 @@
     },
     {
       "id": "act1_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "Inside the primary debate arena, Low-Energy Jeb! and Little Marco are rehearsing their focus-grouped soundbites while Barry Teleprompter watches from the VIP box wearing his infamous August 28, 2014 summer tan suit and sipping a 2014 Marine One styrofoam latte!",
@@ -337,6 +338,7 @@
     },
     {
       "id": "act1_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_karoline",
       "side": "CENTER_NARRATOR",
       "text": "Welcome to Chapter 3 of Act I! It is May 5, 2016 inside Trump Tower Grill. Commander America is sitting at his desk over a stack of old newspapers\u2014including a 1990s bikini photo of his second wife Marla Maples\u2014giving a big thumbs-up over a deep-fried fiesta tortilla shell!",
@@ -430,6 +432,7 @@
     },
     {
       "id": "act1_ch4_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "It is Election Eve, November 2016! Hill-Rod arrives on the debate stage fresh off taking five swipes to get through a Bronx subway turnstile, pulling Ninja Squirrel hot sauce out of her purse on The Breakfast Club, and telling Virginia voters to 'Pok\u00e9mon Go-to-the-Polls'!",
@@ -475,6 +478,7 @@
     },
     {
       "id": "act1_tb_ch1_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "Live from Chappaqua, New York! A beige 1990s server tower in the basement is smoking, spark plugs are flying, and Hill-Rod is standing over the motherboard with a microfiber cloth and a bottle of Lysol!",
@@ -595,6 +599,7 @@
     },
     {
       "id": "act1_tb_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "To prove to voters that Hill-Rod hasn't been riding purely in armored Secret Service Suburbans since 1992, her campaign has scheduled three 'Everyday Normal Person' moments: a Snapchat video in Iowa, a subway ride at the 170th Street station in the Bronx, and an interview with Zach Two-Ferns!",
@@ -656,6 +661,7 @@
     },
     {
       "id": "act1_tb_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "comey_tall",
       "side": "RIGHT",
       "text": "*Pokes his 6-foot-8 head out from behind the blue curtain on November 6, 2016* Our software finished scanning the laptop in 48 hours and every single email was just a duplicate! My bad!",
@@ -664,6 +670,7 @@
     },
     {
       "id": "act1_tb_ch4_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "comey_tall",
       "side": "RIGHT",
       "text": "*Pokes his 6-foot-8 head back out from behind the blue curtain on November 6, 2016\u201448 hours before Election Day* Oh, hi again, Secretary Hill-Rod! Funny story: our automated hashing software finished scanning Anthony Weiner's laptop in forty-eight hours and every single email was just a duplicate of the ones we already cleared back in July! My bad! Good luck in Wisconsin\u2014which you haven't visited once since the April primary!",
@@ -729,6 +736,7 @@
     },
     {
       "id": "act2_ch1_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "Welcome to Act II (2017\u20132020): Five brand-new chapters of executive chaos! It is January 21, 2017 inside the West Wing. White House Press Secretary Spicy Sean has already chewed and swallowed 35 pieces of Orbit Cinnamon gum whole before noon\u2014right after sneaking into the Eisenhower Executive Office Building at 8:00 PM to steal a mini-fridge from junior research staffers!",
@@ -852,6 +860,7 @@
     },
     {
       "id": "act2_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_karoline",
       "side": "CENTER_NARRATOR",
       "text": "We are inside the Oval Office in the summer of 2017. Sitting on the historic Resolute Desk is a polished red wooden box with a brass button on top, while outside on the Truman Balcony the August 21, 2017 total solar eclipse is beginning to darken the sky!",
@@ -949,6 +958,7 @@
     },
     {
       "id": "act2_ch3_sharpie_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_hulk",
       "side": "CENTER_NARRATOR",
       "text": "WELCOME TO CHAPTER 3 OF ACT II, BROTHER! From shooting NBA three-pointers with rolls of Bounty paper towels in San Juan, to redrawing Hurricane Dorian's cone into Alabama with a black Sharpie marker, to investigating why Americans have to flush low-flow toilets fifteen times\u2014this chapter is pure non-stop 2017\u20132019 history!",
@@ -1071,6 +1081,7 @@
     },
     {
       "id": "act2_ch4_scif_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "We are inside the House Intelligence Secure Compartmented Information Facility (SCIF). Kicking open the acoustic vault door is your new party companion: Kash Subpoena\u2014carrying his four-page February 2018 Nunes FISA Memo under one arm and a stack of $19.99 illustrated children's books under the other!",
@@ -1174,6 +1185,7 @@
     },
     {
       "id": "act2_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_karoline",
       "side": "CENTER_NARRATOR",
       "text": "We are inside the House Chamber in 2020! Standing on the Speaker's dais behind Commander America is Speaker Nancy Palooza\u2014flanked by two $24,000 stainless-steel Sub-Zero freezers stuffed with $12 pints of Jeni's Splendid Ice Cream, a stack of pre-scored State of the Union pages, and a fresh blowout from an unmasked visit to a locked-down San Francisco hair salon!",
@@ -1220,6 +1232,7 @@
     },
     {
       "id": "act2_tb_ch1_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "Washington, D.C., 2017 to 2020! Speaker Nancy Palooza strides down the Capitol hallways, power-heels clicking, armed with a fresh blowout, a killer gavel, and an eye for high-stakes tech stock options!",
@@ -1288,6 +1301,7 @@
     },
     {
       "id": "act2_tb_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "It is February 4, 2020 on the raised rostrum of the House Chamber! Commander America just handed Nancy Palooza his printed State of the Union address, snubbed her outstretched handshake, and is currently holding forth about hurricane markers and bathroom water pressure!",
@@ -1386,6 +1400,7 @@
     },
     {
       "id": "act2_tb_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kjp",
       "side": "CENTER_NARRATOR",
       "text": "It is April 14, 2020 in San Francisco! While the entire country is locked indoors baking sourdough bread during quarantine, Speaker Nancy Palooza has invited James Corden's Late Late Show cameras into her gourmet kitchen to show off how she's surviving lockdown!",
@@ -1478,6 +1493,7 @@
     },
     {
       "id": "act2_tb_ch4_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "We are inside the House Clerk's Periodic Transaction Report (PTR) Vault! On the wall, retail traders have launched an actual exchange-traded fund ticker\u2014'NANC'\u2014just to copy Paul and Nancy's deep-in-the-money tech call options on Alphabet, Visa, and Palo Alto Networks!",
@@ -1580,6 +1596,7 @@
     },
     {
       "id": "act2_tb_ch5_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "It is 11:30 AM on November 7, 2020 at 7339 State Road in an industrial strip of northeast Philadelphia! After Commander America tweeted 'Big press conference today in Philadelphia at Four Seasons, 11:00am' and then corrected it to 'Four Seasons Total Landscaping,' reporters have gathered in front of a beige garage door wedged directly between the Delaware Valley Crematorium and Fantasy Island Adult Books!",
@@ -1633,6 +1650,7 @@
     },
     {
       "id": "act3_ch1_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "Welcome to Act III (2021\u20132023)! On Day One of January 2021, Joe Naptime evicted the red wooden Diet Coke valet button from the Resolute Desk and replaced it with a freezer full of Jeni's Splendid Chocolate Chip ice cream! Meanwhile, out on the tarmac at Joint Base Andrews on March 19, 2021, a brisk breeze is blowing across the stairs of Air Force One!",
@@ -1733,6 +1751,7 @@
     },
     {
       "id": "act3_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_karoline",
       "side": "CENTER_NARRATOR",
       "text": "We are inside the wood-paneled Senate Judiciary Committee Chamber. Leaning into his microphone with a slow, syrupy Louisiana drawl is your newest party member: Senator Foghorn Kennedy!",
@@ -1831,6 +1850,7 @@
     },
     {
       "id": "act3_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "It is 2022\u20132023: The Great Classified Cardboard Box War! On the left side of the screen is the gilded Lake Room bathroom at Mar-a-Lago, where dozens of cardboard bankers boxes are stacked next to the toilet beneath a crystal chandelier; on the right side is Joe Naptime's Wilmington garage, where classified Ukraine and Iran folders sit in a crushed box on the floor next to his green 1967 Chevrolet Corvette Stingray!",
@@ -1925,6 +1945,7 @@
     },
     {
       "id": "act3_ch4_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "It is August 24, 2023 at the Fulton County Jail on Rice Street in Atlanta, Georgia. Commander America has just stepped up to the booking camera for Booking #P01135809\u2014after filling out his own height and weight form in advance!",
@@ -2009,6 +2030,7 @@
     },
     {
       "id": "act3_ch5_baskin_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_karoline",
       "side": "CENTER_NARRATOR",
       "text": "We are inside a Baskin-Robbins ice-cream parlor in Portland, Oregon! Standing at the counter while Consumer Price Index inflation sits at a 40-year high of 8.2% is Joe Naptime\u2014holding a double-scoop chocolate chip waffle cone in one hand and reading straight off a giant glass teleprompter!",
@@ -2055,6 +2077,7 @@
     },
     {
       "id": "act3_tb_ch1_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "Summer 2021! Joe Naptime slides into the Oval Office behind a pair of dark aviators, gripping a fresh double-scoop waffle cone of Jeni's Chocolate Chip ice cream and ready to take on the world!",
@@ -2178,6 +2201,7 @@
     },
     {
       "id": "act3_tb_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kjp",
       "side": "CENTER_NARRATOR",
       "text": "It is July 8, 2022 inside the Roosevelt Room! The speechwriting staff typed bracketed stage directions onto the teleprompter glass\u2014'[End of quote. Repeat the line.]'\u2014assuming nobody would ever read the brackets out loud!",
@@ -2269,6 +2293,7 @@
     },
     {
       "id": "act3_tb_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "It is October 15, 2022 inside a Baskin-Robbins in Portland, Oregon! Inflation just hit a 40-year high of 8.2%, and Joe Naptime has stepped up to the glass freezer case to order his signature double-scoop chocolate chip waffle cone!",
@@ -2364,6 +2389,7 @@
     },
     {
       "id": "act3_tb_ch4_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kjp",
       "side": "CENTER_NARRATOR",
       "text": "It is January 12, 2023 inside Joe Naptime's Wilmington, Delaware garage! Parked in the center is his prized green 1967 Chevrolet Corvette Stingray, and sitting on the concrete floor right beside the rear tire is a crushed cardboard box containing classified documents from his Vice Presidential days!",
@@ -2471,6 +2497,7 @@
     },
     {
       "id": "act3_tb_ch5_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "We are at the intersection of the Mar-a-Lago Bathroom Chandelier Vault and the Fulton County Booking Desk! Commander America is standing in front of thirty cardboard bankers boxes stacked in a gilded shower stall while handing out 'NEVER SURRENDER!' mugshot coffee mugs and claiming he weighs 215 pounds!",
@@ -2517,6 +2544,7 @@
     },
     {
       "id": "act4_ch1_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "Welcome to Act IV (2024): Five chapters of Coconut Trees, Venn Diagrams, Donut Shop Interrogations, and McDonald's Fry Baskets! It is August 22, 2024 inside Holt's Sweet Shoppe in Valdosta, Georgia, where your newest party companion\u2014JD Pants\u2014is attempting human small talk with a bakery clerk in front of twenty television cameras!",
@@ -2634,6 +2662,7 @@
     },
     {
       "id": "act4_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "After Sunday afternoon July 21, 2024\u2014when Joe Naptime dropped out via a 1:46 PM X post from Rehoboth Beach\u2014Vice President Kamala Coconut inherited the top of the ticket! Let's review her greatest geographic and chronological masterpieces!",
@@ -2711,6 +2740,7 @@
     },
     {
       "id": "act4_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_karoline",
       "side": "CENTER_NARRATOR",
       "text": "We are at the Electric Yellow School Bus Depot, where three glowing Venn diagram circles are intersecting above a teleprompter in Flint, Michigan that just froze on the words '32 Days!'",
@@ -2798,6 +2828,7 @@
     },
     {
       "id": "act4_ch4_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "It is October 2024\u2014the peak of campaign photo-op theater! First, on October 20 in Feasterville-Trevose, Pennsylvania, Commander America takes off his suit jacket, ties a yellow-trimmed McDonald's apron over his white dress shirt and red silk tie, and steps up to the deep fryer!",
@@ -2882,6 +2913,7 @@
     },
     {
       "id": "act4_ch5_coconut_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_karoline",
       "side": "CENTER_NARRATOR",
       "text": "We have reached the heart of the Coconut Grove! Standing atop the Unburdened Dais is Vice President Kamala Coconut\u2014ready to drop the full philosophical weight of what can be, unburdened by what has been!",
@@ -2920,6 +2952,7 @@
     },
     {
       "id": "act4_tb_ch1_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "Sunday afternoon, July 21, 2024! Joe Naptime drops out from Rehoboth Beach, and Vice President Kamala Coconut takes the mic, completely unburdened by what has been!",
@@ -3022,6 +3055,7 @@
     },
     {
       "id": "act4_tb_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "We are inside Holt's Sweet Shoppe in Valdosta, Georgia on August 22, 2024! Standing at the pastry counter is Republican VP nominee JD Pants\u2014asking every employee how long the building has existed before ordering 'some sprinkle stuff, whatever makes sense'!",
@@ -3110,6 +3144,7 @@
     },
     {
       "id": "act4_tb_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kjp",
       "side": "CENTER_NARRATOR",
       "text": "We are inside the Hall of the Passage of Time! Here, every speech loops back into itself like an infinity symbol while internet sleuths zoom in 4,000% on Kamala's pearl earrings!",
@@ -3197,6 +3232,7 @@
     },
     {
       "id": "act4_tb_ch4_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "It is September 10, 2024 at the National Constitution Center in Philadelphia! Kamala Coconut walks all the way behind Commander America's podium to force the first presidential debate handshake since 2016\u2014and then drops the ultimate bait about his rally crowd sizes!",
@@ -3244,6 +3280,7 @@
     },
     {
       "id": "act4_tb_ch5_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kjp",
       "side": "CENTER_NARRATOR",
       "text": "It is late October 2024! Commander America is leaning out of a closed-to-the-public McDonald's drive-thru window wearing a yellow-trimmed fry apron over his silk tie\u2014right beside a white Green Bay garbage truck and a neon-orange reflective safety vest!",
@@ -3290,6 +3327,7 @@
     },
     {
       "id": "act5_ch1_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "Welcome to Act V (2024\u20132026): The Grand Finale Era! I'm Kayleigh Binder-Tabs, with Karoline Podium-Boss and Hulkster 24-Pythons! It is October 5, 2024 at the Butler Farm Show grounds in Pennsylvania\u2014where Guest Tech-Support Summon Musk-X has just sprinted onto the stage in an all-black 'Dark Gothic MAGA' cap and leaped into a mid-air 'X' star-jump exposing four inches of billionaire midriff!",
@@ -3385,6 +3423,7 @@
     },
     {
       "id": "act5_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_hulk",
       "side": "CENTER_NARRATOR",
       "text": "WELCOME TO JULY 18, 2024 AT THE FISERV FORUM IN MILWAUKEE AND THE 'DOGE' HEADQUARTERS, BROTHER! Watch me step up to the convention podium in a black blazer, rip off my outer shirt to reveal a Trump-Vance shirt, and then rip THAT shirt in half too\u2014LET TRUMPAMANIA RUN WILD, BROTHER!",
@@ -3472,6 +3511,7 @@
     },
     {
       "id": "act5_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "Welcome to New York City\u2014the 'Istanbul of America'! Reclining in a $15,000 Turkish Airlines lie-flat business-class suite while eating a late-night fillet of 'strictly vegan' Chilean sea bass at Osteria La Baia is New York's self-proclaimed 'Swagger Man,' Mayor Swagger!",
@@ -3567,6 +3607,7 @@
     },
     {
       "id": "act5_ch4_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_karoline",
       "side": "CENTER_NARRATOR",
       "text": "We have arrived in Astoria, Queens! Standing in front of a chapati food truck wearing a bespoke thrifted suit under a floral kitchen apron is Zohran Cardamom\u2014formerly known in the 2016\u20132019 rap scene as 'Young Cardamom' and 'Mr. Cardamom'!",
@@ -3672,6 +3713,7 @@
     },
     {
       "id": "act5_ch5_finale_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kayleigh",
       "side": "CENTER_NARRATOR",
       "text": "We have arrived at the 2026 Bipartisan Roast Arena! Across the stage stand Zohran Cardamom ('Mr. Cardamom') in his Nani rap apron, Kamala Coconut with her Three-Circle Venn Diagram, and Joe Naptime with his 10-clip Real-Audio Gibberish Megaphone and Double-Scoop Chocolate Chip Waffle Cone!",
@@ -3710,6 +3752,7 @@
     },
     {
       "id": "act5_tb_ch1_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "Welcome to 2025 and 2026! Up in New York City, Ugandan-born rap producer turned democratic socialist Zohran Cardamom ('Mr. Cardamom') and swaggering table-water connoisseur Mayor Swagger take the stage!",
@@ -3815,6 +3858,7 @@
     },
     {
       "id": "act5_tb_ch2_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kjp",
       "side": "CENTER_NARRATOR",
       "text": "We are inside Gracie Mansion with Mayor Swagger! On the table sit a plastic baby doll, a glass jar of marbles, a plate of midnight Chilean sea bass from Osteria La Baia, a locked 6-digit iPhone, and a stack of Turkish Airlines lie-flat boarding passes!",
@@ -3904,6 +3948,7 @@
     },
     {
       "id": "act5_tb_ch3_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "We are at the Cybertruck Demo Stage! Across from us stands billionaire Guest Summon Musk-X\u2014wearing his black 'Dark Gothic MAGA' hat, clutching a porcelain bathroom sink, and standing beside a Cybertruck with two steel-ball-shattered windows!",
@@ -3998,6 +4043,7 @@
     },
     {
       "id": "act5_tb_ch4_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_kjp",
       "side": "CENTER_NARRATOR",
       "text": "We are inside the Department of Government Efficiency ('DOGE') hearing chamber! Beneath a giant Shiba Inu meme banner stand JD Pants with a box of 'whatever makes sense' glazed donuts, Wizard Kash with his $19.99 'Plot Against the King' children's book, and Senator Foghorn Kennedy with his Oxford law degree disguised as a Louisiana porch drawl!",
@@ -4037,6 +4083,7 @@
     },
     {
       "id": "act5_tb_ch5_intro",
+      "healPartyOnEnter": "half",
       "speakerId": "narrator_psaki",
       "side": "CENTER_NARRATOR",
       "text": "Welcome to the 2026 Bipartisan Grand Finale Stage! Across the golden arena stand Commander America in his McDonald's Fry Apron and Neon-Orange Garbage Vest, Musk-X in his Dark Gothic MAGA hat, and the Red Wooden Diet Coke Valet Box!",
@@ -4090,6 +4137,7 @@
     },
     {
       "id": "act8_ch5_intro",
+      "healPartyOnEnter": "full",
       "speakerId": "zohran_cardamom",
       "side": "RIGHT",
       "text": "Yo, it's Mr. Cardamom pulling up in the chapati truck with Nani! Freeze the rent and free the Q70 buses!",
