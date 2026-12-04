@@ -13,8 +13,8 @@
           "templateId": "pundit_producer",
           "atbGauge": 0.25,
           "speed": 40,
-          "hp": 133,
-          "attack": 27
+          "hp": 174,
+          "attack": 39
         },
         {
           "templateId": "lobbyist",
@@ -22,8 +22,8 @@
           "isTargeted": true,
           "atbGauge": 0.25,
           "speed": 36,
-          "hp": 157,
-          "attack": 30
+          "hp": 205,
+          "attack": 43
         }
       ],
       "environmentId": "golden_atrium"
@@ -72,13 +72,13 @@
           "templateId": "barry_tan_suit",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 328,
+          "hp": 390,
           "attack": 33
         },
         {
           "templateId": "dijon_waiter",
           "atbGauge": 0.25,
-          "hp": 171,
+          "hp": 203,
           "attack": 24
         }
       ],
@@ -97,20 +97,20 @@
           "templateId": "hill_rod_boss",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 426,
-          "attack": 34
+          "hp": 587,
+          "attack": 32
         },
         {
           "templateId": "bleachbit_server",
           "atbGauge": 0.2,
-          "hp": 219,
-          "attack": 25
+          "hp": 302,
+          "attack": 24
         },
         {
           "templateId": "fern_intern",
           "atbGauge": 0.25,
-          "hp": 179,
-          "attack": 23
+          "hp": 247,
+          "attack": 22
         }
       ],
       "environmentId": "debate_stage"
@@ -129,14 +129,14 @@
           "isTargeted": true,
           "atbGauge": 0.3,
           "hp": 461,
-          "attack": 24
+          "attack": 27
         },
         {
           "templateId": "potted_fern",
           "id": "potted_fern_1",
           "atbGauge": 0.2,
           "hp": 253,
-          "attack": 19
+          "attack": 21
         }
       ],
       "environmentId": "talk_show_set"
@@ -155,13 +155,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 1085,
-          "attack": 17
+          "attack": 18
         },
         {
           "templateId": "billy_bus_minion",
           "atbGauge": 0.25,
           "hp": 492,
-          "attack": 12
+          "attack": 13
         },
         {
           "templateId": "escalator_extra",
@@ -185,14 +185,14 @@
           "templateId": "aerial_spin_anchor",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 474,
-          "attack": 20
+          "hp": 610,
+          "attack": 23
         },
         {
           "templateId": "hostile_fact_checker",
           "atbGauge": 0.3,
-          "hp": 356,
-          "attack": 18
+          "hp": 458,
+          "attack": 21
         }
       ],
       "environmentId": "national_mall"
@@ -212,19 +212,19 @@
           "templateId": "pelosi",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 654,
+          "hp": 1786,
           "attack": 50
         },
         {
           "templateId": "fact_checker",
           "atbGauge": 0.25,
-          "hp": 352,
+          "hp": 961,
           "attack": 38
         },
         {
           "templateId": "anonymous_source",
           "atbGauge": 0.2,
-          "hp": 315,
+          "hp": 860,
           "attack": 37
         }
       ],
@@ -244,14 +244,14 @@
           "templateId": "noaa_meteorologist",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 932,
-          "attack": 42
+          "hp": 1482,
+          "attack": 68
         },
         {
           "templateId": "plumbing_inspector",
           "atbGauge": 0.25,
-          "hp": 613,
-          "attack": 37
+          "hp": 975,
+          "attack": 60
         }
       ],
       "environmentId": "supply_gym"
@@ -271,13 +271,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 2149,
-          "attack": 45
+          "attack": 50
         },
         {
           "templateId": "the_mooch_boss",
           "atbGauge": 0.4,
           "hp": 1481,
-          "attack": 44
+          "attack": 48
         }
       ],
       "environmentId": "national_mall"
@@ -296,13 +296,13 @@
           "templateId": "kash_wizard_boss",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 2321,
+          "hp": 2515,
           "attack": 48
         },
         {
           "templateId": "brave_book_golem",
           "atbGauge": 0.25,
-          "hp": 1339,
+          "hp": 1451,
           "attack": 38
         }
       ],
@@ -322,20 +322,20 @@
           "templateId": "rudy_ghoul_boss",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 2035,
-          "attack": 39
+          "hp": 1896,
+          "attack": 43
         },
         {
           "templateId": "commander_sharpie",
           "atbGauge": 0.3,
-          "hp": 1964,
-          "attack": 41
+          "hp": 1830,
+          "attack": 45
         },
         {
           "templateId": "landscaping_mower",
           "atbGauge": 0.2,
-          "hp": 912,
-          "attack": 29
+          "hp": 850,
+          "attack": 32
         }
       ],
       "environmentId": "landscaping_lot"
@@ -355,14 +355,14 @@
           "templateId": "af1_staircase_gust",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 1500,
-          "attack": 55
+          "hp": 2669,
+          "attack": 74
         },
         {
           "templateId": "rehoboth_toe_cage_bike",
           "atbGauge": 0.25,
-          "hp": 1030,
-          "attack": 45
+          "hp": 1833,
+          "attack": 61
         }
       ],
       "environmentId": "airport_tarmac"
@@ -383,14 +383,14 @@
           "templateId": "chandelier_archivist",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 1551,
-          "attack": 64
+          "hp": 2373,
+          "attack": 87
         },
         {
           "templateId": "corvette_garage_drone",
           "atbGauge": 0.25,
-          "hp": 1034,
-          "attack": 53
+          "hp": 1582,
+          "attack": 72
         }
       ],
       "environmentId": "gilded_storage"
@@ -411,20 +411,20 @@
           "templateId": "joe_naptime_baskin_boss",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 958,
-          "attack": 52
+          "hp": 2479,
+          "attack": 68
         },
         {
           "templateId": "repeat_line_prompter",
           "atbGauge": 0.25,
-          "hp": 516,
-          "attack": 41
+          "hp": 1335,
+          "attack": 54
         },
         {
           "templateId": "two_scoop_golem",
           "atbGauge": 0.2,
-          "hp": 561,
-          "attack": 39
+          "hp": 1451,
+          "attack": 51
         }
       ],
       "environmentId": "ice_cream_parlor"
@@ -471,13 +471,13 @@
           "templateId": "foghorn_kennedy_boss",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 4574,
+          "hp": 4956,
           "attack": 118
         },
         {
           "templateId": "article_five_binder",
           "atbGauge": 0.25,
-          "hp": 2726,
+          "hp": 2953,
           "attack": 98
         }
       ],
@@ -498,20 +498,20 @@
           "templateId": "commander_mugshot_boss",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 4382,
-          "attack": 85
+          "hp": 4748,
+          "attack": 73
         },
         {
           "templateId": "bathroom_chandelier_golem",
           "atbGauge": 0.25,
-          "hp": 2516,
-          "attack": 68
+          "hp": 2726,
+          "attack": 59
         },
         {
           "templateId": "never_surrender_merch",
           "atbGauge": 0.2,
-          "hp": 2087,
-          "attack": 61
+          "hp": 2261,
+          "attack": 53
         }
       ],
       "environmentId": "booking_room"
@@ -531,14 +531,14 @@
           "templateId": "archivist_boss",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 1807,
-          "attack": 70
+          "hp": 2147,
+          "attack": 77
         },
         {
           "templateId": "redaction_guard",
           "atbGauge": 0.25,
-          "hp": 1257,
-          "attack": 59
+          "hp": 1494,
+          "attack": 65
         }
       ],
       "environmentId": "secure_vault"
@@ -560,14 +560,14 @@
           "templateId": "donut_shop_case",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 1465,
-          "attack": 144
+          "hp": 3398,
+          "attack": 112
         },
         {
           "templateId": "swiss_cheese_purist",
           "atbGauge": 0.25,
-          "hp": 1017,
-          "attack": 122
+          "hp": 2359,
+          "attack": 95
         }
       ],
       "environmentId": "donut_shop"
@@ -589,13 +589,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 2716,
-          "attack": 100
+          "attack": 97
         },
         {
           "templateId": "teleprompter_glitch",
           "atbGauge": 0.25,
           "hp": 1791,
-          "attack": 86
+          "attack": 83
         }
       ],
       "environmentId": "coconut_grove"
@@ -645,13 +645,13 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 5652,
-          "attack": 127
+          "attack": 113
         },
         {
           "templateId": "people_on_tv_set",
           "atbGauge": 0.25,
           "hp": 3216,
-          "attack": 102
+          "attack": 91
         }
       ],
       "environmentId": "debate_stage"
@@ -673,19 +673,19 @@
           "isTargeted": true,
           "atbGauge": 0.35,
           "hp": 3349,
-          "attack": 125
+          "attack": 146
         },
         {
           "templateId": "garbage_truck_vest",
           "atbGauge": 0.25,
           "hp": 1967,
-          "attack": 101
+          "attack": 118
         },
         {
           "templateId": "vance_diet_dew",
           "atbGauge": 0.2,
           "hp": 1701,
-          "attack": 91
+          "attack": 106
         }
       ],
       "environmentId": "drive_thru"
@@ -707,14 +707,14 @@
           "templateId": "shattered_cybertruck",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 1757,
-          "attack": 115
+          "hp": 3761,
+          "attack": 128
         },
         {
           "templateId": "sec_420_auditor",
           "atbGauge": 0.25,
-          "hp": 1216,
-          "attack": 97
+          "hp": 2603,
+          "attack": 108
         }
       ],
       "environmentId": "rally_stage"
@@ -736,13 +736,13 @@
           "templateId": "omnibus_pork_golem",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 1649,
+          "hp": 3824,
           "attack": 108
         },
         {
           "templateId": "dealbook_boycott_exec",
           "atbGauge": 0.25,
-          "hp": 1049,
+          "hp": 2433,
           "attack": 92
         }
       ],
@@ -765,14 +765,14 @@
           "templateId": "mayor_swagger_boss",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 1751,
-          "attack": 91
+          "hp": 4665,
+          "attack": 107
         },
         {
           "templateId": "turkish_lie_flat_seat",
           "atbGauge": 0.25,
-          "hp": 1117,
-          "attack": 74
+          "hp": 2976,
+          "attack": 87
         }
       ],
       "environmentId": "airport_lounge"
@@ -794,20 +794,20 @@
           "templateId": "zohran_cardamom_boss",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 1644,
-          "attack": 63
+          "hp": 5374,
+          "attack": 50
         },
         {
           "templateId": "kamala_venn_ally",
           "atbGauge": 0.3,
-          "hp": 1162,
-          "attack": 53
+          "hp": 3798,
+          "attack": 42
         },
         {
           "templateId": "joe_naptime_ally",
           "atbGauge": 0.25,
-          "hp": 1162,
-          "attack": 53
+          "hp": 3798,
+          "attack": 42
         }
       ],
       "environmentId": "finale_arena"
@@ -830,14 +830,14 @@
           "templateId": "rent_board_lobbyist",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 6789,
-          "attack": 221
+          "hp": 5608,
+          "attack": 245
         },
         {
           "templateId": "mta_turnstile_drone",
           "atbGauge": 0.25,
-          "hp": 4572,
-          "attack": 184
+          "hp": 3777,
+          "attack": 204
         }
       ],
       "environmentId": "queens_street"
@@ -860,14 +860,14 @@
           "templateId": "passcode_cracker",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 8056,
-          "attack": 264
+          "hp": 7506,
+          "attack": 247
         },
         {
           "templateId": "rat_summit_inspector",
           "atbGauge": 0.25,
-          "hp": 5528,
-          "attack": 221
+          "hp": 5151,
+          "attack": 207
         }
       ],
       "environmentId": "airport_lounge"
@@ -890,13 +890,13 @@
           "templateId": "musk_x_starjump_boss",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 7703,
+          "hp": 6738,
           "attack": 185
         },
         {
           "templateId": "porcelain_sink_golem",
           "atbGauge": 0.25,
-          "hp": 4782,
+          "hp": 4183,
           "attack": 148
         }
       ],
@@ -920,20 +920,20 @@
           "templateId": "vance_doge_boss",
           "isTargeted": true,
           "atbGauge": 0.35,
-          "hp": 6806,
-          "attack": 297
+          "hp": 7239,
+          "attack": 260
         },
         {
           "templateId": "kash_doge_boss",
           "atbGauge": 0.3,
-          "hp": 6380,
-          "attack": 284
+          "hp": 6786,
+          "attack": 249
         },
         {
           "templateId": "kennedy_doge_boss",
           "atbGauge": 0.25,
-          "hp": 6380,
-          "attack": 284
+          "hp": 6786,
+          "attack": 249
         }
       ],
       "environmentId": "secure_vault"
@@ -956,20 +956,20 @@
           "templateId": "commander_finale_boss",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 9096,
-          "attack": 144
+          "hp": 7352,
+          "attack": 148
         },
         {
           "templateId": "musk_x_finale_ally",
           "atbGauge": 0.3,
-          "hp": 6555,
-          "attack": 128
+          "hp": 5298,
+          "attack": 132
         },
         {
           "templateId": "diet_coke_mecha",
           "atbGauge": 0.25,
-          "hp": 5084,
-          "attack": 113
+          "hp": 4109,
+          "attack": 116
         }
       ],
       "environmentId": "finale_arena"
@@ -991,13 +991,13 @@
           "templateId": "battery_golem",
           "isTargeted": true,
           "atbGauge": 0.25,
-          "hp": 1998,
+          "hp": 3555,
           "attack": 143
         },
         {
           "templateId": "mandate_drone",
           "atbGauge": 0.35,
-          "hp": 1077,
+          "hp": 1916,
           "attack": 124
         }
       ],
@@ -1020,20 +1020,20 @@
           "templateId": "kamala",
           "isTargeted": true,
           "atbGauge": 0.4,
-          "hp": 1239,
-          "attack": 162
+          "hp": 3341,
+          "attack": 119
         },
         {
           "templateId": "yellow_venn",
           "atbGauge": 0.45,
-          "hp": 561,
-          "attack": 123
+          "hp": 1513,
+          "attack": 90
         },
         {
           "templateId": "blue_venn",
           "atbGauge": 0.3,
-          "hp": 594,
-          "attack": 114
+          "hp": 1602,
+          "attack": 84
         }
       ],
       "environmentId": "coconut_grove"
